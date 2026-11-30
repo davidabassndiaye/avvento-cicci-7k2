@@ -17,7 +17,7 @@ const SUGGERIMENTO = "Pensa al giorno in cui è iniziato tutto.";  // compare do
 const FRASI = {
   1: "Non aspettarti niente di speciale, ma pur di farti vedere quanto ci tengo a te mi sono inventato questa idea, oggi e' il nostro mesiversario,e come primo regalo tira fuori la mglia dell' inter che andiamo a vedere la nostra PAZZA.",
   2: "Sucaa.",
-  3: "",
+  3: "asbrega fiori",
   4: "",
   5: "",
   6: "",
