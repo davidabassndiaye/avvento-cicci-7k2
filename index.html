@@ -211,13 +211,12 @@
   </dialog>
   <div class="toast" id="toast" role="status"></div>
 
-  <script src="frasi.js"></script>
+  <script>document.write('<script src="frasi.js?t=' + Date.now() + '"><\/script>');</script>   <!-- evita che frasi.js resti in cache -->
   <script>
     const $ = (id) => document.getElementById(id);
     const params = new URLSearchParams(location.search);
     const testDay = parseInt(params.get("test"), 10);   // ?test=10 simula il 10 dicembre
     const KEY = testDay ? "avvento-test" : "avvento-aperti";
-    const ACCESSO_KEY = "avvento-accesso";
     const ridotto = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const griglia = $("griglia"), finestra = $("finestra");
 
@@ -340,7 +339,6 @@
     }
     function verifica() {
       if (pin === PIN) {
-        scrivi(ACCESSO_KEY, "ok");
         sblocca(true);
         return;
       }
@@ -374,7 +372,19 @@
         $("neve").appendChild(f);
       }
     }
-    if (leggi(ACCESSO_KEY, "") === "ok") sblocca(false);
+
+    // il pin non viene mai ricordato: ogni volta che lasci la pagina, al ritorno lo richiede
+    function blocca() {
+      pin = "";
+      disegnaPin();
+      $("errore").textContent = "";
+      if (finestra.open) finestra.close();
+      document.body.classList.remove("benvenuta");
+      document.body.classList.add("bloccato");
+      scrollTo(0, 0);
+    }
+    document.addEventListener("visibilitychange", () => { if (document.hidden) blocca(); });
+    addEventListener("pageshow", (e) => { if (e.persisted) location.reload(); });
   </script>
 </body>
 </html>
