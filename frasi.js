@@ -17,10 +17,10 @@ const SUGGERIMENTO = "Pensa al giorno in cui è iniziato tutto.";  // compare do
 const FRASI = {
   1: "Non aspettarti niente di speciale, ma pur di farti vedere quanto ci tengo a te mi sono inventato questa idea, oggi e' il nostro mesiversario,e come primo regalo tira fuori la mglia dell' inter che andiamo a vedere la nostra PAZZA.",
   2: "Secondo giorno,oggi mercoledi' mi cadono le palle, ma almeno ieri ci siam divertiti(spero), siccome vengo dal passato non posso saperlo. Buona giornata amore, ti amo <3",
-  3: "asbrega fiori",
-  4: "",
-  5: "",
-  6: "",
+  3: "TERZO DAYYY.Tre cose che mi piacciono di te:adoro il tuo modo di vestire perche' sei versatile ed elegante quando serve,i tuoi occhi quando sorridi,e i tuoi scatti di affetto/pazzia.Ce ne sono tante altre ma oggi e'solo il terzo giorno quindi solo 3,non corriamo.Ti amo ,ci vediamo domani con la quarta casella bebi.(P.S. se percaso oggi ti ha scritto un coglione chiedendoti di andare in hotel da lui,girami il numero che gli mando un trans.)",
+  4: "Lets goo quarto fucking day darlingggg.Ce li stiam godendo sti mesi ma spesso temo che l'infatuazione dei primi mesi ti passi e ti stanchi di noi, ma me li godo perche' come li sto vivendo con te,con nessun altra.Spero un po ti stia intrigando sto calendario perche' e' bello succoso.Ti amoo...
+  5: "(P.S. preparati che domani seratona,e sorpresina,una cazzatina non aspettarti chissa' che)",
+  6: "Siamo vivi da ieri sera? beh speriam di si,devo stare nele condizioni di andare da mia nonna.Oggi domenica,non so se ci siamo gia organizzati per dormire insieme,beh sarebbe assurdo,speriamo in un prima o poi.",
   7: "",
   8: "",
   9: "",
