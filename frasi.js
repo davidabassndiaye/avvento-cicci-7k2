@@ -25,7 +25,7 @@ const FRASI = {
   8: "Giorno ottooo,spero di esser sopravvissuto ieri a lavoro,mi aspettavo ci fosse l'inferno.Sicuro ti avro' pensata tutto il giorno(come sempre)sperando di finire presto e vederti.ti amoo",
   9: "L'ho sistemato amore,dovrebbe funzionare tutto mo,ieri son stato davvero bene,spero di aver fatto una buona impressione a tua mamma.(p.s. SONO ANCORA PIENISSIMO,ho mangiato assai assai,tutto buonissimo)",
   10: "Giorno dieci,non so se ieri son riuscito a passare visto che oggi avro' due verifiche e devo studiare,in ogni caso preparati che domani ci vediamoooo,Ti amooo",
-  11: "Venerdii oggi ci vediamoo,non so se avro' casa libera,ma nel caso se ti va di venire a cena da me recuperiamo quella cenetta in sospeso che avevamo,ti preparo qualcosa io finalmente direi.",
+  11: "Venerdii oggi avrai il 18 quindi non so se ci vediamoo ma sabato perforza,non so se avro' casa libera,ma nel caso se ti va di venire a cena da me recuperiamo quella cenetta in sospeso che avevamo,ti preparo qualcosa io finalmente direi.ti amoo",
   12: "",
   13: "",
   14: "",
