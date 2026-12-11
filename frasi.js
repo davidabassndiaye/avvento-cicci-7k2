@@ -26,7 +26,7 @@ const FRASI = {
   9: "L'ho sistemato amore,dovrebbe funzionare tutto mo,ieri son stato davvero bene,spero di aver fatto una buona impressione a tua mamma.(p.s. SONO ANCORA PIENISSIMO,ho mangiato assai assai,tutto buonissimo)",
   10: "Giorno dieci,non so se ieri son riuscito a passare visto che oggi avro' due verifiche e devo studiare,in ogni caso preparati che domani ci vediamoooo,Ti amooo",
   11: "Venerdii oggi avrai il 18 quindi non so se ci vediamoo ma sabato perforza,non so se avro' casa libera,ma nel caso se ti va di venire a cena da me recuperiamo quella cenetta in sospeso che avevamo,ti preparo qualcosa io finalmente direi.ti amoo",
-  12: "",
+  12: "Sabatooooo,stase ci vediamoo,oggi voglio solo ricordarti di quanto sei importante per me,sorridi sempre che sei contagiosa,ti amo❤️ ",
   13: "",
   14: "",
   15: "",
