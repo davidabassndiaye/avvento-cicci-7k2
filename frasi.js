@@ -38,5 +38,5 @@ const FRASI = {
   21: "Lunedì,meno un giorno alle vacanze non vedo l'ora di vederci la mattina prima che tu parta e dormire assieme,magari domani organizziam qualcosa io e te o anche con gli altri in disco,ti amo bimba.",
   22: "-3 giorni a nataleeeee,non sei curiosa di vedere il tuo regalo?ieri ho fatto vedere a tutti quanto fosse bello e gli ho raccontato della giornata di shopping,ti sfoggio sempre io amore.",
   23: "-2 giornii ed è nataleee.Mi piace passare le sere con te a cazzeggiare e farci le coccole,sono diverse dal solito;ma d'altronde tutto con te mi piace,ti amo bebesita. ",
-  24: "",
+  24: "-1,domani è nataleee,finalmente il primo assieme anche se non fisicamente.Non vedo l'ora che tu apra il mio regalo,secondo me ti piacerà tanto tanto.(manca anche sempre meno al tuo viaggio a Miami mi mancherai tanto,ti amo❤️❤️❤️",
 };
