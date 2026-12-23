@@ -37,6 +37,6 @@ const FRASI = {
   20: "Polpette dell'IKEAAAAA,ci sfondiamo oggi,ieri sera son stato bene da voi,mi son proprio divertito tutti insieme a chiacchierare ridere e scherzare,non lo facevo da tanto,spero ricapiti.RINGRAZIA TANTISSIMO la Lilli per la cena e l'ospitalità,l' avrei salutata ma stava dormendo;inoltre oggi cerca di svegliarti presto che dobbiam fare altre tappe oltre all'IKEA,tra cui quella per il tuo regalo😉,e dobbiam pure mangiare,quindi se io ho il videoclip alle 14.30,cerchiamo di andar presto così passiam una bella giornata di shopping tranquilli.Ti amo tanto amore mio🐎❤️ ",
   21: "Lunedì,meno un giorno alle vacanze non vedo l'ora di vederci la mattina prima che tu parta e dormire assieme,magari domani organizziam qualcosa io e te o anche con gli altri in disco,ti amo bimba.",
   22: "-3 giorni a nataleeeee,non sei curiosa di vedere il tuo regalo?ieri ho fatto vedere a tutti quanto fosse bello e gli ho raccontato della giornata di shopping,ti sfoggio sempre io amore.",
-  23: "",
+  23: "-2 giornii ed è nataleee.Mi piace passare le sere con te a cazzeggiare e farci le coccole,sono diverse dal solito;ma d'altronde tutto con te mi piace,ti amo bebesita. ",
   24: "",
 };
